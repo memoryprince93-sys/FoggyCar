@@ -1,0 +1,9 @@
+train: D:\my_artical\train\ultralytics-yolo11-12-Barcode\ultralytics-yolo11-12-Barcode\FoggyCar-YOLO\train\images
+val: D:\my_artical\train\ultralytics-yolo11-12-Barcode\ultralytics-yolo11-12-Barcode\FoggyCar-YOLO\valid\images
+nc: 5
+names: 
+- motorbike
+- bicycle
+- car
+- bus
+- person
